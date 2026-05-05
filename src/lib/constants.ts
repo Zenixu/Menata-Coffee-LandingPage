@@ -8,9 +8,9 @@ export const BRAND = {
   whatsapp: "6283840517052",
   instagram: "https://www.instagram.com/menatacoffeeeatery/",
   mapsUrl:
-    "https://www.google.com/maps/place/Menata+Coffee+%26+Eatery/@-6.8233499,107.1278712,18.24z/data=!4m6!3m5!1s0x2e6831c64fb195c7:0x1fa40364a64dd81c!8m2!3d-6.8224375!4d107.1284768!16s%2Fg%2F11w902pvj9?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D",
+    "https://www.google.com/maps/place/Menata+Coffee+%26+Eatery/@-6.8233499,107.1278712,18z/data=!4m6!3m5!1s0x2e6831c64fb195c7:0x1fa40364a64dd81c!8m2!3d-6.8224375!4d107.1284768!16s%2Fg%2F11w902pvj9!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D",
   mapsLink:
-    "https://www.google.com/maps/place/Menata+Coffee+%26+Eatery/@-6.8233499,107.1278712,18.24z/data=!4m6!3m5!1s0x2e6831c64fb195c7:0x1fa40364a64dd81c!8m2!3d-6.8224375!4d107.1284768!16s%2Fg%2F11w902pvj9?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D",
+    "https://www.google.com/maps/place/Menata+Coffee+%26+Eatery/@-6.8233499,107.1278712,18z/data=!4m6!3m5!1s0x2e6831c64fb195c7:0x1fa40364a64dd81c!8m2!3d-6.8224375!4d107.1284768!16s%2Fg%2F11w902pvj9!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D",
 };
 
 export const OPENING_HOURS = [

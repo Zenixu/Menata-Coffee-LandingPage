@@ -62,10 +62,10 @@ export default function LocationSection() {
           >
             <iframe
               title="Menata Coffee Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.5!2d107.1434!3d-6.8212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68a5c22ff7cfdf%3A0x5da6f8c6ebdf4571!2sMenata%20Coffee%20%26%20Eatery!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.551817454807!2d107.12628812502758!3d-6.822432843085203!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6831c64fb195c7%3A0x1fa40364a64dd81c!2sMenata%20Coffee%20%26%20Eatery!5e0!3m2!1sen!2sid!4v1714918928374!5m2!1sen!2sid"
               width="100%"
               height="100%"
-              style={{ border: 0, filter: "sepia(30%) saturate(80%) hue-rotate(345deg)" }}
+              style={{ border: 0, filter: "sepia(20%) saturate(90%) contrast(90%)" }}
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
