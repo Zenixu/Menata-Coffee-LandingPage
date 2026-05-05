@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6B4226;
+  --color-secondary: #D4A373;
+  --color-accent: #E8C07D;
+  --color-bg: #F5F1EB;
+  --color-text: #2A1F1A;
+  --font-heading: "Playfair Display", serif;
+  --font-accent: "Cormorant", serif;
+  --font-body: "Inter", sans-serif;
+  
+  --breakpoint-xs: 375px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+@layer base {
+  :root {
+    --color-primary: #6B4226;
+    --color-secondary: #D4A373;
+    --color-accent: #E8C07D;
+    --color-bg: #F5F1EB;
+    --color-text: #2A1F1A;
+    --font-heading: "Playfair Display", serif;
+    --font-accent: "Cormorant", serif;
+    --font-body: "Inter", sans-serif;
+  }
+
+  * {
+    @apply border-gray-200;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    @apply antialiased overflow-x-hidden;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Custom Cursor */
+.custom-cursor {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s, height 0.2s, background 0.2s;
+  will-change: left, top;
+  mix-blend-mode: multiply;
+}
+
+.cursor-follower {
+  position: fixed;
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid var(--color-secondary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99998;
+  transform: translate(-50%, -50%);
+  will-change: left, top;
+  opacity: 0.7;
+  transition: width 0.3s, height 0.3s, opacity 0.3s, border-color 0.3s;
+}
+
+.custom-cursor.cursor-hover {
+  width: 24px;
+  height: 24px;
+  background: var(--color-accent);
+  opacity: 0.4;
+}
+
+.cursor-follower.follower-hover {
+  width: 56px;
+  height: 56px;
+  border-color: var(--color-primary);
+  border-width: 1px;
+  opacity: 0.3;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.marquee-track {
+  animation: marquee 28s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track-reverse {
+  animation: marquee-reverse 24s linear infinite;
+  will-change: transform;
+}
+
+/* Grain texture overlay */
+.grain::after {
+  content: "";
+  position: fixed;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  opacity: 0.022;
+  pointer-events: none;
+  z-index: 9999;
+  animation: grain 8s steps(10) infinite;
+}
+
+@keyframes grain {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-2%, -5%); }
+  20% { transform: translate(-6%, 3%); }
+  30% { transform: translate(4%, -4%); }
+  40% { transform: translate(-1%, 6%); }
+  50% { transform: translate(-5%, 1%); }
+  60% { transform: translate(3%, -5%); }
+  70% { transform: translate(5%, 2%); }
+  80% { transform: translate(-3%, 4%); }
+  90% { transform: translate(2%, -1%); }
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(253, 252, 251, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(166, 124, 82, 0.15);
+}
+
+/* Utility classes */
+.section-pad {
+  @apply py-20 md:py-32;
+}
+
+.font-heading { font-family: var(--font-heading); }
+.font-accent { font-family: var(--font-accent); }
+.font-body { font-family: var(--font-body); }
+
+@keyframes marquee-infinite {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-33.333%); }
+}
+
+.animate-marquee-infinite {
+  animation: marquee-infinite 80s linear infinite;
+}
+
+.pause-marquee {
+  animation-play-state: paused;
+}
+
